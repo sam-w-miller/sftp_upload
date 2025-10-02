@@ -1,0 +1,13 @@
+{
+  "sftp": {
+    "host": "XXXXXXX",
+    "port": 22,
+    "username": "XXXXXXX",
+    "password": "XXXXXXXX",
+    "remote_path": "XXXXXXXXX"
+  },
+  "file_path": "XXXXXXXXXX",
+  "file_type": ".csv",
+  "file_name_format": "yyyy-mm-dd",
+  "get_yesterday": "Y"
+}
